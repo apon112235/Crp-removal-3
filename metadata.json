@@ -1,0 +1,6 @@
+{
+  "name": "ClearFrame Studio",
+  "description": "Mobile-first creator media studio for video, photo, and audio transformation, metadata scrubbing, and multi-resolution export (720p, 1280p, 4K, MP3, WAV, AAC, FLAC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
